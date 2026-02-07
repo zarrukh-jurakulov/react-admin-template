@@ -1,4 +1,3 @@
-// shared/api/fetcher.ts
 import type { AxiosRequestConfig } from "axios";
 import api from "./api";
 
